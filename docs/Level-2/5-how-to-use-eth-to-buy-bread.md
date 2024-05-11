@@ -1,8 +1,8 @@
 ---
-sidebar_position: 1
+sidebar_position: 5
 ---
 
-# 2.4) How to use ETH to buy new wheels? 
+# How to use ETH to buy bread ? 
 
 First you have to try to make your local skateshop to take ETH payments, here are some arguments to do so… 
 

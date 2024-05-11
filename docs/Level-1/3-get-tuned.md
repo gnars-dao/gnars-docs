@@ -1,9 +1,16 @@
 ---
-sidebar_position: 5
+sidebar_position: 3
 ---
 
-# 1.5) How to use Discord?
+# Get Tuned 
 
+## Newsletter 
+
+## Twitter
+
+## Instagram 
+
+## Discord
 
 ### To use Discord on the Gnars Discord Server, follow these steps:
 
@@ -13,8 +20,4 @@ sidebar_position: 5
 4. Chat with others: Once you have joined the Gnars Discord Server, you can participate in text and voice chats with other members of the community. You can also create channels for different topics or join existing channels.
 5. Use Discord features: Discord offers a number of features that you can use to enhance your experience, such as voice and video calling, screen sharing, and custom emojis. You can access these features by clicking on the icons at the bottom of the Discord app.
 
-<iframe src="https://discord.com/widget?id=928811922244137020&theme=dark" width="800" height="500" align="right" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
-
-
-
-
+<iframe src="https://discord.com/widget?id=928811922244137020&theme=dark" width="100%" height="500" align="right" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
